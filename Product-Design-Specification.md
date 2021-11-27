@@ -1,5 +1,3 @@
-# Product Design Specification
-
 ## Executive Summary
 Our device is one that will automatically dispense food for fish in a tank. There are many reasons for its use, such as, you might not be home when it's time to feed the fish, or maybe you just don't want to worry about feeding them and you just want to enjoy looking at them. All in all, it’s mainly a device that brings you convenience. It would be used by people who have aquariums in their home or any other place. The device settings would be set by the user via a control panel for things like the intervals in which the food is dispensed and the amount of food. The device would also relay information via a LED screen regarding the process, like how much time is left before it dispenses again.
 
