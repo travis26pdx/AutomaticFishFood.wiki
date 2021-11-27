@@ -21,3 +21,4 @@ The Automatic Fish Feeder is controlled by an ATmega328p-pu microprocessor progr
 * [Schematic](https://github.com/travis26pdx/AutomaticFishFood/blob/schematic/team6_schematic_v0.3.pdf)
 * [Printed Circuit Board (PCB)](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FF_PCB.PNG)
 * [Code](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FishFood.ino)
+* [KiCAD Project File](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FishFood_kicad.zip)
