@@ -6,11 +6,9 @@ We all love our pets and want to take care of them as best as we can. Sometimes 
 
 Block Diagram:
 
-
-
 Links:
 
 * [Product Design Specification](https://github.com/travis26pdx/AutomaticFishFood/wiki/Product-Design-Specification)
 * Parts List (BOM)
-* Schematic
+* [Schematic](https://github.com/travis26pdx/AutomaticFishFood/blob/schematic/team6_schematic_v0.3.pdf)
 * PCB
