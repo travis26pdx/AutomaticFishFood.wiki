@@ -10,7 +10,7 @@ Block Diagram:
 
 Links:
 
-Product Design Specification
+[Product Design Specification](https://github.com/travis26pdx/AutomaticFishFood/wiki/Product-Design-Specification)
 Parts List (BOM)
 Schematic
 PCB
