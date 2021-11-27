@@ -9,6 +9,8 @@ Block Diagram:
 Links:
 
 * [Product Design Specification](https://github.com/travis26pdx/AutomaticFishFood/wiki/Product-Design-Specification)
+* [Decision Matrix](https://github.com/travis26pdx/AutomaticFishFood/blob/main/Team6_HW5_Decision.pdf)
+* [Functional Decomposition](https://github.com/travis26pdx/AutomaticFishFood/blob/main/Team6_Functional_Decomposition.pdf)
 * Parts List (BOM)
 * [Schematic](https://github.com/travis26pdx/AutomaticFishFood/blob/schematic/team6_schematic_v0.3.pdf)
 * PCB
