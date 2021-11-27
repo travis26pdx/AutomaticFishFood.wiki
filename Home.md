@@ -14,3 +14,4 @@ Links:
 * Parts List (BOM)
 * [Schematic](https://github.com/travis26pdx/AutomaticFishFood/blob/schematic/team6_schematic_v0.3.pdf)
 * PCB
+* [Code](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FishFood.ino)
