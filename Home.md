@@ -19,7 +19,7 @@ The Automatic Fish Feeder is controlled by an ATmega328p-pu microprocessor progr
 * [Product Design Specification](https://github.com/travis26pdx/AutomaticFishFood/wiki/Product-Design-Specification)
 * [Decision Matrix](https://github.com/travis26pdx/AutomaticFishFood/blob/main/Team6_HW5_Decision.pdf)
 * [Functional Decomposition](https://github.com/travis26pdx/AutomaticFishFood/blob/main/Team6_Functional_Decomposition.pdf)
-* [Parts List / BOM](https://github.com/travis26pdx/AutomaticFishFood/wiki/Parts-List)Parts List (BOM)
+* [Parts List / BOM](https://github.com/travis26pdx/AutomaticFishFood/wiki/Parts-List)
 * [Schematic](https://github.com/travis26pdx/AutomaticFishFood/blob/schematic/team6_schematic_v0.3.pdf)
 * [Printed Circuit Board (PCB)](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FF_PCB.PNG)
 * [Code](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FishFood.ino)
