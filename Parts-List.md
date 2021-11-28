@@ -1,9 +1,9 @@
-Bill Of Materials for: [6] [FishFood]
+## Bill Of Materials for: [FishFood]
 
-Last modified: [11/10/2021]
+### Last modified: [11/10/2021]
 
 PCB version: [0.5]
-BOM revision: [0.1]|	|	P/NP|	=Place/Not Place (components marked NP are not stuffed on the board)|	|	|	|	|	|	|	
+BOM revision: [0.1]	P/NP|	=Place/Not Place (components marked NP are not stuffed on the board)
 
 | Cnt|	Part References|	P/NP|	Mfg|	Mfg PN|	Description|	Notes|	Dist|	Dist Part Number|	Order Link|	Cost Ea.|	Cost Total|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -29,10 +29,11 @@ BOM revision: [0.1]|	|	P/NP|	=Place/Not Place (components marked NP are not stuf
 |	|	|	|	|	|	|	|	|	|	TOTAL:|	63.31|
 
 
-VERSION INFO|	|	|	|	|	|	|	|	|	|	|	|
-|	|	|	|	|	|	|	|	|	|	|	|
-Rev|	Date|	Notes|	|	|	|	|	|	|	|	|	|
-0.1|	44510|	Initial BOM. Based on schematic.|	|	|	|	|	|	|	|	|	|
+##  VERSION INFO
+
+| Rev|	Date|	Notes|	
+| ---|---|---|
+| 0.1|	44510|	Initial BOM. Based on schematic.|	
 
 
 [Download BOM (Excel File)](https://github.com/travis26pdx/AutomaticFishFood/blob/main/ECE%20411%20-%20Team6%20-%20BOM.xlsx)
