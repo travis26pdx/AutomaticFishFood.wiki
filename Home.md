@@ -6,7 +6,7 @@ We all love our pets and want to take care of them as best as we can. Sometimes 
 
 ## Technical Description
 
-The Automatic Fish Feeder is controlled by an ATmega328p-pu microprocessor programmed using the Arduino IDE, and can be programmed in circuit.  A servo motor rotates an auger after a timer finishes a set interval.  This interval can be adjusted by the user via a single button, and is adjusted in 12 hour intervals, from 12 hours up to 72 hours.  The user can cause an immediate feed event by holding down the button for 1 second (1000 ms).  An OLED display shows the time remaining until the next feed event.
+The Automatic Fish Feeder is controlled by an ATmega328p-pu microprocessor programmed using the Arduino IDE, and can be programmed in circuit.  A servo motor rotates an auger after a timer finishes a set interval.  This interval can be adjusted by the user via a single button, and is adjusted in 12 hour intervals, from 12 hours up to 72 hours.  The user can cause an immediate feed event by holding down the button for 1 second (1000 ms).  An OLED display shows the time remaining until the next feed event. The device can be powered by any mini-USB cable input that delivers 5V, such as one connected to a standard phone charger or computer USB port.
 
 ## Block Diagram
 
