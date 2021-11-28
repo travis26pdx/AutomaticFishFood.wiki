@@ -1,6 +1,6 @@
-## Bill Of Materials for: [FishFood]
+Bill Of Materials for: [FishFood]
 
-### Last modified: [11/10/2021]
+Last modified: [11/10/2021]
 
 PCB version: [0.5]
 BOM revision: [0.1]	P/NP|	=Place/Not Place (components marked NP are not stuffed on the board)
@@ -29,7 +29,7 @@ BOM revision: [0.1]	P/NP|	=Place/Not Place (components marked NP are not stuffed
 |	|	|	|	|	|	|	|	|	|	TOTAL:|	63.31|
 
 
-##  VERSION INFO
+VERSION INFO
 
 | Rev|	Date|	Notes|	
 | ---|---|---|
