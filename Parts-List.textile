@@ -1,5 +1,7 @@
 Bill Of Materials for: [FishFood]
 
+"Download BOM (Excel File)":https://github.com/travis26pdx/AutomaticFishFood/blob/main/ECE%20411%20-%20Team6%20-%20BOM.xlsx
+
 Last modified: [11/10/2021]
 
 PCB version: [0.5]
@@ -36,4 +38,3 @@ VERSION INFO
 | 0.1|	44510|	Initial BOM. Based on schematic.|	
 
 
-[Download BOM (Excel File)](https://github.com/travis26pdx/AutomaticFishFood/blob/main/ECE%20411%20-%20Team6%20-%20BOM.xlsx)
