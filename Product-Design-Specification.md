@@ -26,13 +26,20 @@ disruption in 110VAC power
 
 ## System Architecture
 
-[blockdiagram]
+![Block Diagram](https://github.com/travis26pdx/AutomaticFishFood/blob/main/FF_blockdiagram.PNG)
 
 ## Design Specification
 ● Power Source: 110 VAC Adapter with 5V DC Output
+
 ● Input: User Input SPST Momentary Push Buttons - D6R90 F2 LFS
+
 ● Processor: ATMega328p-pu programmed via Arduino IDE
+
 ● Output: 4.8 VDC Servo motor that rotates an auger passing through the hopper containing the fish food. Food is dispensed as the auger rotates.
+
 ● Output: OLED Display that displays the operational information to the user.
+
 ● Development Environment: Arduino IDE, Arduino UNO
+
 ● Mechanical Design: The electronics are contained within an enclosure box. The hopper, servo motor and auger are located on top of the enclosure box
+
